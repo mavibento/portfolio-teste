@@ -1,8 +1,7 @@
 body {
-  font-family: Arial, sans-serif;
-  background-color: #e8eef5;
-  padding: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30 px;
 }
 
-h1 { color: #174a7e; }
-h2 { color: #333; }
+h1{color: #333;}
